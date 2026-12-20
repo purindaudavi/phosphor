@@ -1,0 +1,12 @@
+{
+  "phosphor": 1,
+  "mode": 0,
+  "gain": 2.25,
+  "phase": 90,
+  "mono": true,
+  "beam": 1.25,
+  "grid": false,
+  "persistence": 88,
+  "bloom": 0.72,
+  "color": 1
+}

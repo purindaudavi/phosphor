@@ -1,0 +1,13 @@
+{
+  "phosphor": 1,
+  "mode": 0,
+  "gain": 1,
+  "phase": 0,
+  "delayMs": 0,
+  "ac": false,
+  "curvature": false,
+  "grid": true,
+  "dwell": true,
+  "zoom": 1,
+  "persistence": 92
+}

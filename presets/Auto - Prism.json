@@ -1,0 +1,9 @@
+{
+  "phosphor": 1,
+  "mode": 4,
+  "spectrumTint": true,
+  "beam": 1.45,
+  "persistence": 128,
+  "bloom": 1,
+  "depth": 0.65
+}

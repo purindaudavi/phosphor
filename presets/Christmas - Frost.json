@@ -1,0 +1,12 @@
+{
+  "phosphor": 1,
+  "mode": 1,
+  "pattern": 0,
+  "beam": 2.1,
+  "grid": false,
+  "color": 0,
+  "speed": 0.79,
+  "depth": 0.57,
+  "persistence": 94,
+  "bloom": 1.22
+}

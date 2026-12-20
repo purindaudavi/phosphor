@@ -1,0 +1,12 @@
+{
+  "phosphor": 1,
+  "mode": 2,
+  "sweep": 3,
+  "traces": 6,
+  "modulation": 0.87,
+  "depth": 0.73,
+  "beam": 2.25,
+  "grid": false,
+  "bloom": 1.18,
+  "persistence": 159
+}
